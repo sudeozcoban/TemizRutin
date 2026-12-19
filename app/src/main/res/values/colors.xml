@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="verdict_clean_bg">#DFF1E3</color>
+    <color name="verdict_clean_fg">#1E6B3A</color>
+    <color name="verdict_caution_bg">#FFF1D6</color>
+    <color name="verdict_caution_fg">#8A5A00</color>
+    <color name="verdict_warning_bg">#FADADA</color>
+    <color name="verdict_warning_fg">#9B1C1C</color>
+    <color name="verdict_unknown_bg">#E6E9EC</color>
+    <color name="verdict_unknown_fg">#4A5560</color>
+    <color name="tr_green">#2E7D5B</color>
+    <color name="tr_green_light">#D7EBDF</color>
+    <color name="tr_green_dark">#123D2A</color>
+    <color name="tr_cream">#FAF7F0</color>
+    <color name="tr_cream_dark">#ECE7DA</color>
+    <color name="tr_text">#1E2923</color>
+    <color name="tr_text_secondary">#5B6A62</color>
+</resources>

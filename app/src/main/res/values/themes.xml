@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.TemizRutin" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/tr_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/tr_green_light</item>
+        <item name="colorOnPrimaryContainer">@color/tr_green_dark</item>
+        <item name="colorSecondary">@color/tr_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/tr_green_light</item>
+        <item name="colorOnSecondaryContainer">@color/tr_green_dark</item>
+        <item name="android:colorBackground">@color/tr_cream</item>
+        <item name="colorSurface">@color/tr_cream</item>
+        <item name="colorOnSurface">@color/tr_text</item>
+        <item name="colorOnSurfaceVariant">@color/tr_text_secondary</item>
+        <item name="colorSurfaceContainerLow">@color/white</item>
+        <item name="colorSurfaceContainer">@color/tr_cream_dark</item>
+        <item name="colorSurfaceContainerHighest">@color/tr_cream_dark</item>
+    </style>
+
+    <style name="Theme.TemizRutin" parent="Base.Theme.TemizRutin" />
+</resources>

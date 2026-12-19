@@ -1,0 +1,29 @@
+{
+  "groups": {
+    "retinoids": ["retinol", "retinal", "retinyl", "adapalene", "tretinoin", "retinoic acid"],
+    "aha": ["glycolic acid", "lactic acid", "mandelic acid", "malic acid", "tartaric acid"],
+    "bha": ["salicylic acid", "betaine salicylate"],
+    "pha": ["gluconolactone", "lactobionic acid"],
+    "benzoyl_peroxide": ["benzoyl peroxide"],
+    "vitamin_c": ["ascorbic acid", "ascorbyl glucoside", "sodium ascorbyl phosphate",
+      "magnesium ascorbyl phosphate", "ethyl ascorbic acid"]
+  },
+  "rules": [
+    { "a": "retinoids", "b": "aha", "level": "CAUTION",
+      "message": "Retinoid ile AHA birlikte kullanımı tahrişi artırabilir. Farklı akşamlarda kullanmayı düşünün." },
+    { "a": "retinoids", "b": "bha", "level": "CAUTION",
+      "message": "Retinoid ile BHA birlikte kullanımı kuruluk ve tahrişe yol açabilir." },
+    { "a": "retinoids", "b": "pha", "level": "CAUTION",
+      "message": "Retinoid ile PHA birlikte kullanımı hassas ciltlerde tahriş yapabilir." },
+    { "a": "retinoids", "b": "benzoyl_peroxide", "level": "WARNING",
+      "message": "Retinoid ile benzoil peroksit birlikte tahriş edici olabilir. Doktorunuz birlikte önermediyse aynı rutinde kullanmayın." },
+    { "a": "vitamin_c", "b": "benzoyl_peroxide", "level": "WARNING",
+      "message": "Benzoil peroksit C vitaminini oksitleyerek etkisini azaltabilir." },
+    { "a": "vitamin_c", "b": "aha", "level": "CAUTION",
+      "message": "C vitamini ile AHA birlikte asidik yük ve tahrişi artırabilir." },
+    { "a": "vitamin_c", "b": "bha", "level": "CAUTION",
+      "message": "C vitamini ile BHA birlikte asidik yük ve tahrişi artırabilir." },
+    { "a": "aha", "b": "bha", "level": "CAUTION",
+      "message": "AHA ve BHA birlikte aşırı pillinge (soyma) neden olabilir." }
+  ]
+}
