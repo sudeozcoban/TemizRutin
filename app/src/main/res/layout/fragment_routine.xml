@@ -38,12 +38,18 @@
                 android:textSize="17sp"
                 android:textStyle="bold" />
 
-            <LinearLayout
-                android:id="@+id/conflict_container"
+            <ScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:orientation="vertical" />
+                android:maxHeight="140dp">
+
+                <LinearLayout
+                    android:id="@+id/conflict_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </ScrollView>
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
 
